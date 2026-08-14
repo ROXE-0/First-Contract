@@ -1,0 +1,20 @@
+{
+  "devDependencies": {
+    "@nomicfoundation/hardhat-ignition": "^3.1.8",
+    "@nomicfoundation/hardhat-ignition-viem": "3.1.6",
+    "@nomicfoundation/hardhat-toolbox-viem": "^5.0.7",
+    "@nomicfoundation/hardhat-verify": "^3.0.22",
+    "@types/node": "^22.20.1",
+    "forge-std": "github:foundry-rs/forge-std#v1.9.4",
+    "hardhat": "^3.13.0",
+    "typescript": "~6.0.3",
+    "viem": "^2.55.15"
+  },
+  "type": "module",
+  "dependencies": {
+    "dotenv": "^17.4.2"
+  },
+  "allowScripts": {
+    "esbuild@0.28.2": true
+  }
+}

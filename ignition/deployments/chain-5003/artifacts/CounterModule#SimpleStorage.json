@@ -1,0 +1,53 @@
+{
+  "_format": "hh3-artifact-1",
+  "contractName": "SimpleStorage",
+  "sourceName": "contracts/SimpleStorage.sol",
+  "abi": [
+    {
+      "anonymous": false,
+      "inputs": [
+        {
+          "indexed": false,
+          "internalType": "uint256",
+          "name": "newValue",
+          "type": "uint256"
+        }
+      ],
+      "name": "NumberUpdated",
+      "type": "event"
+    },
+    {
+      "inputs": [],
+      "name": "getNumber",
+      "outputs": [
+        {
+          "internalType": "uint256",
+          "name": "",
+          "type": "uint256"
+        }
+      ],
+      "stateMutability": "view",
+      "type": "function"
+    },
+    {
+      "inputs": [
+        {
+          "internalType": "uint256",
+          "name": "_newNumber",
+          "type": "uint256"
+        }
+      ],
+      "name": "setNumber",
+      "outputs": [],
+      "stateMutability": "nonpayable",
+      "type": "function"
+    }
+  ],
+  "bytecode": "0x6080604052348015600e575f5ffd5b5060df80601a5f395ff3fe6080604052348015600e575f5ffd5b50600436106030575f3560e01c80633fb5c1cb146034578063f2c9ecd8146045575b5f5ffd5b6043603f3660046093565b6059565b005b5f5460405190815260200160405180910390f35b5f8190556040518181527f939f2783f4b99373bd9b6912aff8f7316ea141b98eb02e47c8a96bdae0d654b39060200160405180910390a150565b5f6020828403121560a2575f5ffd5b503591905056fea2646970667358221220c12c78981b5bcb8b1e4482fa253f52909b00392b5747e8e37b52d47cdf280c3264736f6c634300081c0033",
+  "deployedBytecode": "0x6080604052348015600e575f5ffd5b50600436106030575f3560e01c80633fb5c1cb146034578063f2c9ecd8146045575b5f5ffd5b6043603f3660046093565b6059565b005b5f5460405190815260200160405180910390f35b5f8190556040518181527f939f2783f4b99373bd9b6912aff8f7316ea141b98eb02e47c8a96bdae0d654b39060200160405180910390a150565b5f6020828403121560a2575f5ffd5b503591905056fea2646970667358221220c12c78981b5bcb8b1e4482fa253f52909b00392b5747e8e37b52d47cdf280c3264736f6c634300081c0033",
+  "linkReferences": {},
+  "deployedLinkReferences": {},
+  "immutableReferences": {},
+  "inputSourceName": "project/contracts/SimpleStorage.sol",
+  "buildInfoId": "solc-0_8_28-d67e05e2de15c0dbe6481bb75b358c7d0fa98de2"
+}
